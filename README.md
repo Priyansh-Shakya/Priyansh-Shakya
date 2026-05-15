@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+👋 Hi, I'm Priyansh<br>B.Tech Computer Science & AIML student passionate about Full Stack Development, AI/ML, conversational AI systems, and scalable backend architecture.<br><br>🌱 About Me<br>I enjoy building practical applications, experimenting with AI systems, and exploring how modern LLMs behave in real-world conversational environments. I’m especially interested in backend workflows, reusable developer tooling, and AI-powered applications.<br><br>🔭 I'm currently working on<br><br>* Flutter applications<br>* FastAPI backend architecture<br>* AI-powered productivity app ideas<br>* Reusable starter templates & developer workflows<br>* Learning deeper concepts in Deep Learning & LLM fine-tuning<br><br>🤝 I'm looking to collaborate on<br><br>* Flutter & FastAPI projects<br>* AI/ML experiments<br>* Conversational AI systems<br>* Open-source developer tools<br><br>🛠️ I'm looking for help with<br><br>* Advanced backend architecture<br>* Production-level AI deployment<br>* Scalable system design<br>* MLOps & inference optimization<br><br>📚 I'm currently learning<br><br>* Deep Learning fundamentals<br>* Neural Networks<br>* PostgreSQL optimization<br>* LLM fine-tuning (LoRA)<br>* Conversational AI workflows<br>* NumPy, Pandas & Matplotlib<br><br>💬 Ask me about<br><br>* Flutter development<br>* FastAPI basics<br>* AI chatbot systems<br>* LLM behavior & prompt experimentation<br>* Backend workflows & developer tooling<br><br>⚡ Fun fact<br>I got deeply interested in conversational AI after years of experimenting with chatbot systems and observing how LLMs behave across different interaction styles, personas, and long-context conversations.<br>
 
-<!--
-**Priyansh-Shakya/Priyansh-Shakya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/priyansh.shakya.06) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Valid_Crashout_) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Priyansh-Shakya&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Priyansh-Shakya&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Priyansh-Shakya&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=Priyansh-Shakya&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
