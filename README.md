@@ -1,5 +1,12 @@
-# 💫 About Me:
-👋 Hi, I'm Priyansh<br>B.Tech Computer Science & AIML student passionate about Full Stack Development, AI/ML, conversational AI systems, and scalable backend architecture.<br><br>🌱 About Me<br>I enjoy building practical applications, experimenting with AI systems, and exploring how modern LLMs behave in real-world conversational environments. I’m especially interested in backend workflows, reusable developer tooling, and AI-powered applications.<br><br>🔭 I'm currently working on<br><br>* Flutter applications<br>* FastAPI backend architecture<br>* AI-powered productivity app ideas<br>* Reusable starter templates & developer workflows<br>* Learning deeper concepts in Deep Learning & LLM fine-tuning<br><br>🤝 I'm looking to collaborate on<br><br>* Flutter & FastAPI projects<br>* AI/ML experiments<br>* Conversational AI systems<br>* Open-source developer tools<br><br>🛠️ I'm looking for help with<br><br>* Advanced backend architecture<br>* Production-level AI deployment<br>* Scalable system design<br>* MLOps & inference optimization<br><br>📚 I'm currently learning<br><br>* Deep Learning fundamentals<br>* Neural Networks<br>* PostgreSQL optimization<br>* LLM fine-tuning (LoRA)<br>* Conversational AI workflows<br>* NumPy, Pandas & Matplotlib<br><br>💬 Ask me about<br><br>* Flutter development<br>* FastAPI basics<br>* AI chatbot systems<br>* LLM behavior & prompt experimentation<br>* Backend workflows & developer tooling<br><br>⚡ Fun fact<br>I got deeply interested in conversational AI after years of experimenting with chatbot systems and observing how LLMs behave across different interaction styles, personas, and long-context conversations.<br>
+# 👋 Hi, I'm Priyansh
+
+B.Tech CSE (AI & ML) student interested in Full Stack Development, AI/ML, conversational AI, and backend systems.
+
+I enjoy building practical applications with Flutter and FastAPI, experimenting with LLMs & AI workflows, and creating reusable developer tools and productivity-focused projects.
+
+Currently learning more about deep learning, scalable backend architecture, PostgreSQL optimization, and LLM fine-tuning.
+
+Open to collaborating on Flutter, FastAPI, AI/ML, and developer tooling projects.
 
 
 ## 🌐 Socials:
